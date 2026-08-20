@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProductAPI - Manage Your Product Endpoints</title>
+  <link rel="stylesheet" crossorigin href="/assets/style-BwgdXh7W.css">
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+  <header class="bg-gray-800 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="index.html" class="text-2xl font-bold text-indigo-400">ProductAPI</a>
+        </div>
+        <nav class="hidden md:flex space-x-8">
+          <a href="index.html#features" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Features</a>
+          <a href="index.html#pricing" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Pricing Engine</a>
+          <a href="index.html#roadmap" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Roadmap</a>
+          <a href="installation.html" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Installation</a>
+        </nav>
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none focus:text-white">
+            <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu (hidden by default, we can toggle via simple JS) -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-700">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a href="index.html#features" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-600">Features</a>
+        <a href="index.html#pricing" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-600">Pricing Engine</a>
+        <a href="index.html#roadmap" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-600">Roadmap</a>
+        <a href="installation.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-600">Installation</a>
+      </div>
+    </div>
+  </header>
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Hero Section -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 mb-20">
+    <div class="text-center">
+      <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+        <span class="block">Take Control of Your</span>
+        <span class="block text-indigo-500">Product Data APIs</span>
+      </h1>
+      <p class="mt-3 max-w-md mx-auto text-base text-gray-400 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+        ProductAPI is a powerful, self-hosted Laravel solution designed for small to medium-sized businesses to manage their own product endpoints, pricing logic, and customer access seamlessly.
+      </p>
+      <div class="mt-5 max-w-md mx-auto sm:flex sm:justify-center md:mt-8">
+        <div class="rounded-md shadow">
+          <a href="installation.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 md:py-4 md:text-lg md:px-10">
+            Get Started
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div id="features" class="mt-32">
+      <h2 class="text-3xl font-extrabold text-white text-center mb-12">Powerful Admin & Client Features</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Admin Features -->
+        <div class="bg-gray-800 rounded-lg p-8 border border-gray-700 hover:border-indigo-500 transition-colors">
+          <div class="w-12 h-12 bg-indigo-500/20 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">Admin Endpoint Management</h3>
+          <p class="text-gray-400">Complete control over your product endpoints. Manage all APIs from a secure admin account. Import and export products and prices effortlessly using scheduled Laravel commands.</p>
+        </div>
+
+        <!-- Client Mode -->
+        <div class="bg-gray-800 rounded-lg p-8 border border-gray-700 hover:border-indigo-500 transition-colors">
+          <div class="w-12 h-12 bg-indigo-500/20 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">Client Mode & Multi-User</h3>
+          <p class="text-gray-400">Customers (Accounts) can manage their own nested users. Assign roles such as <code class="bg-gray-900 text-indigo-300 px-1 py-0.5 rounded">Account User</code> or <code class="bg-gray-900 text-indigo-300 px-1 py-0.5 rounded">Account User Api</code> to grant scoped access to all or specific products.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pricing Wizard -->
+    <div id="pricing" class="mt-20 bg-gray-800 rounded-lg p-8 border border-gray-700">
+      <h3 class="text-2xl font-bold text-white mb-4">Dynamic Pricing Wizard</h3>
+      <p class="text-gray-400 mb-6">The built-in pricing engine intelligently resolves the correct price based on the authenticated account.</p>
+      <div class="flex flex-col md:flex-row gap-6">
+        <div class="flex-1 bg-gray-900 rounded p-6 border-l-4 border-indigo-500">
+          <h4 class="text-white font-semibold mb-2">Account Special Price</h4>
+          <p class="text-sm text-gray-400">If the customer has a specific negotiated rate in the pricing table, the API automatically serves their custom pricing.</p>
+        </div>
+        <div class="flex-1 bg-gray-900 rounded p-6 border-l-4 border-gray-500">
+          <h4 class="text-white font-semibold mb-2">Default Price fallback</h4>
+          <p class="text-sm text-gray-400">If no custom rate exists, the API gracefully falls back to the system default price for the product.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DevOps & Deployment -->
+    <div class="mt-20 text-center">
+      <h3 class="text-2xl font-bold text-white mb-4">Enterprise-Ready DevOps</h3>
+      <p class="text-gray-400 max-w-2xl mx-auto">Built for modern infrastructure. Deploy ProductAPI anywhere using our official <span class="text-indigo-400 font-semibold">Docker</span> images, or leverage standard <span class="text-indigo-400 font-semibold">AWS</span> deployments for high availability and scalability.</p>
+    </div>
+
+    <!-- Roadmap -->
+    <div id="roadmap" class="mt-32">
+      <h2 class="text-3xl font-extrabold text-white text-center mb-12">Incoming Releases & Roadmap</h2>
+      <div class="max-w-3xl mx-auto">
+        <div class="relative border-l border-gray-700 ml-3 md:ml-0">
+          <div class="mb-10 ml-6">
+            <span class="absolute flex items-center justify-center w-6 h-6 bg-indigo-900 rounded-full -left-3 ring-8 ring-gray-900">
+              <svg class="w-3 h-3 text-indigo-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+            </span>
+            <h3 class="flex items-center mb-1 text-lg font-semibold text-white">Stage 1 Completed <span class="bg-indigo-900 text-indigo-300 text-sm font-medium mr-2 px-2.5 py-0.5 rounded ml-3">Latest</span></h3>
+            <p class="mb-4 text-base font-normal text-gray-400">Core API functionality, Admin Dashboard, Client Accounts, Roles, and the Pricing Engine.</p>
+          </div>
+          <div class="mb-10 ml-6">
+            <span class="absolute flex items-center justify-center w-6 h-6 bg-gray-800 rounded-full -left-3 ring-8 ring-gray-900">
+              <div class="w-2 h-2 bg-gray-500 rounded-full"></div>
+            </span>
+            <h3 class="mb-1 text-lg font-semibold text-white">Stage 2: API Analytics</h3>
+            <p class="text-base font-normal text-gray-400">Dashboard metrics for client API usage, rate limiting visualization, and performance tracking.</p>
+          </div>
+          <div class="ml-6">
+            <span class="absolute flex items-center justify-center w-6 h-6 bg-gray-800 rounded-full -left-3 ring-8 ring-gray-900">
+              <div class="w-2 h-2 bg-gray-500 rounded-full"></div>
+            </span>
+            <h3 class="mb-1 text-lg font-semibold text-white">Stage 3: Webhooks & Integrations</h3>
+            <p class="text-base font-normal text-gray-400">Real-time webhook notifications for price changes and product updates. Zapier/Make integrations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-gray-800 mt-12 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+      <p>&copy; 2026 ProductAPI. Built with Laravel.</p>
+      <div class="mt-4 flex justify-center space-x-4">
+        <a href="https://github.com/kemalyen/product-api" class="hover:text-white transition-colors duration-200">GitHub Repository</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
